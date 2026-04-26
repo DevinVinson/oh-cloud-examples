@@ -1,0 +1,20 @@
+{
+  "name": "openhands-cloud-rest-api-examples",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Simple Node.js examples for the OpenHands Cloud REST API",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "help": "node src/index.js help",
+    "hello": "node src/index.js hello",
+    "sandboxes": "node src/index.js sandboxes",
+    "conversation": "node src/index.js conversation",
+    "live-smoke": "node src/openhands-cloud-v1-live-smoke.js",
+    "endpoints": "node src/index.js endpoints",
+    "compare-docs": "node src/index.js compare-docs",
+    "check": "node --check src/index.js && node --check src/openhands-client.js && node --check src/endpoint-catalog.js && node --check src/openhands-cloud-v1-live-smoke.js"
+  }
+}
