@@ -1,6 +1,6 @@
 # OpenHands Cloud REST API Node Examples
 
-A small zero-dependency Node.js project that demonstrates how to talk to the OpenHands Cloud REST API from JavaScript.
+A small zero-dependency Node.js project that demonstrates how to talk to the OpenHands Cloud REST API from JavaScript. This is not official documentation and does not document the full REST API.
 
 ## Why this project exists
 
@@ -11,8 +11,6 @@ The public V1 REST API page is currently very small:
 That page only calls out a few endpoints. To flesh out the example project, this repo was also informed by:
 
 - OpenHands source: <https://github.com/OpenHands/OpenHands>
-- OpenHands SDK examples: <https://github.com/OpenHands/software-agent-sdk>
-- OpenHands SDK docs: <https://docs.openhands.dev/sdk>
 
 This repo stays intentionally small. It includes:
 
